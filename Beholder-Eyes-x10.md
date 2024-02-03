@@ -2,6 +2,10 @@ HP 5 (each)
 
 Speed 10 (each)
 
+Senses
+------
+Undead
+
 Behavior
 --------
 The eyes roll around to move. One random eye will shoot at a nearby character per turn. 
