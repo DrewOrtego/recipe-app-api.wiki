@@ -1,6 +1,6 @@
 HP 5 (each)
 
-Speed 10
+Speed 10 (each)
 
 Behavior
 --------
