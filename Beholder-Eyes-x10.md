@@ -1,9 +1,7 @@
 HP 5 (each)
 
-Speed 10 (each)
+SPD 10 (each)
 
-Senses
-------
 Undead
 
 Behavior
