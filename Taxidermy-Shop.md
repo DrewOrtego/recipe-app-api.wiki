@@ -8,25 +8,9 @@ The Taxidermy shop is dimmly lit. The owner is hard at work stuffing a new anima
 
 There is a second room which players will have to earn the right to enter, after interacting with the owner.
 
-Taxman Personality
-------------------
-Rough, woodsman-like vibe, kind of like Nick Offerman. Hates goblins. Has a back room filled with cryptids he has taxidermied.
 
-Keeps weapons around to fight off any goblins who try to break in. Maybe a couple of goblin heads on pikes outside the shop? Maybe the goblins want you to kill this guy?
-
-Secretly a necromancer who can command an army of taxidermied monsters on-command.
-
-Quest
------
-Wants a new cryptid for his collection. Players can bring the taxidermist the Jackaloupe from the Dark Forest.
-
-Reward
-------
-??????
-
-
-List of Monsters
-----------------
+List of Taxidermied Monsters
+----------------------------
 * [Mimic](https://www.dndbeyond.com/monsters/16957-mimic) Cabinet: A mimicked chest turned into a cabinet, now taxidermied and displayed as a cautionary trophy of a mimic encounter.
 
 * [Griffon](https://www.dndbeyond.com/monsters/16913-griffon) Head Trophy: The preserved head of a griffin, showcasing the prowess of a legendary monster hunter.
@@ -37,8 +21,8 @@ List of Monsters
 
 * Dragonling Trophy: A small taxidermied version of a dragon, mounted on a wooden plaque as a display of a brave adventurer's triumph over a wyrmling.
 
-List of Cryptids
-----------------
+List of Taxidermied Cryptids
+----------------------------
 * Loch Ness Monster Head: A preserved head of the Loch Ness Monster, displayed in a grand hall as a symbol of a sailor's conquest over the mythical lake creature.
 
 * Bigfoot Bust: A massive bust of the elusive Bigfoot, its eyes capturing the mystery and majesty of the creature said to roam the wilderness.
