@@ -25,8 +25,8 @@ List of Taxidermied Cryptids
 ----------------------------
 * Loch Ness Monster Head: A preserved head of the Loch Ness Monster, displayed in a grand hall as a symbol of a sailor's conquest over the mythical lake creature.
 
-* Bigfoot Bust: A massive bust of the elusive Bigfoot, its eyes capturing the mystery and majesty of the creature said to roam the wilderness.
+* (Bigfoot)[https://www.dndbeyond.com/monsters/17096-yeti] Bust: A massive bust of the elusive Bigfoot, its eyes capturing the mystery and majesty of the creature said to roam the wilderness.
 
 * Yeti Pelt Rug: The thick, white fur of a Yeti transformed into a luxurious rug, symbolizing a hunter's triumph over the legendary snow ape.
 
-* Chupacabra Mount: The infamous blood-sucking creature, its taxidermied form mounted as a trophy to prove encounters with the legendary beast.
+* (Chupacabra)[https://www.dandwiki.com/wiki/Chupacabra_(5e_Creature)] Mount: The infamous blood-sucking creature, its taxidermied form mounted as a trophy to prove encounters with the legendary beast.
