@@ -15,7 +15,7 @@ List of Taxidermied Monsters
 
 * [Griffon](https://github.com/DrewOrtego/recipe-app-api/wiki/Griffon-Head) Head Trophy: The preserved head of a griffin, showcasing the prowess of a legendary monster hunter.
 
-* Beholder Eye Collection: A bizarre display of preserved beholder eyes, each with a placard indicating the date and location of acquisition.
+* [Beholder Eye Collection](https://github.com/DrewOrtego/recipe-app-api/wiki/Beholder-Eyes-x10): A bizarre display of preserved beholder eyes, each with a placard indicating the date and location of acquisition.
 
 * [Owlbear Rug](https://github.com/DrewOrtego/recipe-app-api/wiki/Owlbear-Rug): The taxidermied hide of an owlbear, stretched out and displayed as a rug in a hunter's lodge or adventurer's guild.
 
