@@ -1,6 +1,10 @@
-AC 12, HP 20
+AC 12, HP 20, SPD 10
 
 STR 6, DEX 5, CON 5, INT 2, WIS 4, CHA 2
+
+Behavior
+--------
+Since it is just the head-- connected to piece of wood so as to be displayed-- it has to drag itself around by it's beak.
 
 Skills and Senses
 -----------------
