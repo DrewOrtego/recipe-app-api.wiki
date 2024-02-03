@@ -4,7 +4,7 @@ Run by the [Taxman](https://github.com/DrewOrtego/recipe-app-api/wiki/Taxman), i
 
 Setting
 -------
-The Taxidermy shop is dimmly lit, casting an unsettling mood amongst the stuffed creatures on display. Animal heads line the walls along the ceiling, and tables display various creatures. There's hardly any room in the main room to move around without bumping into something stuffed.
+The Taxidermy shop is dimmly lit, casting an unsettling mood amongst the stuffed creatures on display. Animal heads line the walls along the ceiling, and tables display various creatures. There's hardly any room in the main room to move around without bumping into something that has been stuffed or mounted to the wall.
 
 There is a second room which players will have to earn the right to enter, after interacting with the owner.
 
