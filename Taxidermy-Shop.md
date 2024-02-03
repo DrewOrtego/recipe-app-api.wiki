@@ -13,7 +13,7 @@ List of Taxidermied Monsters
 ----------------------------
 * [Mimic](https://github.com/DrewOrtego/recipe-app-api/wiki/Mimic) Cabinet: A mimicked chest turned into a cabinet, now taxidermied and displayed as a cautionary trophy of a mimic encounter.
 
-* [Griffon](https://www.dndbeyond.com/monsters/16913-griffon) Head Trophy: The preserved head of a griffin, showcasing the prowess of a legendary monster hunter.
+* [Griffon](https://github.com/DrewOrtego/recipe-app-api/wiki/Griffon-Head) Head Trophy: The preserved head of a griffin, showcasing the prowess of a legendary monster hunter.
 
 * Beholder Eye Collection: A bizarre display of preserved beholder eyes, each with a placard indicating the date and location of acquisition.
 
