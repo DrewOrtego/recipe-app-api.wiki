@@ -1,6 +1,6 @@
 Plot
 ----
-Run by the "Taxman", it offers taxidermy services and contains many different animals. Has a cyptid section in the back. The Taxman can give a quest to find a cryptid in the forest, which turns out to be a druid shapeshifter.
+Run by the "[Taxman](https://github.com/DrewOrtego/recipe-app-api/wiki/Taxman)", it offers taxidermy services and contains many different animals. Has a cyptid section in the back. The Taxman can give a quest to find a cryptid in the forest, which turns out to be a druid shapeshifter.
 
 Setting
 -------
