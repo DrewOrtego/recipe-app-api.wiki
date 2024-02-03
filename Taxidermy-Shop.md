@@ -27,13 +27,13 @@ Reward
 
 List of Monsters
 ----------------
-* Mimic Cabinet: A mimicked chest turned into a cabinet, now taxidermied and displayed as a cautionary trophy of a mimic encounter.
+* [Mimic](https://www.dndbeyond.com/monsters/16957-mimic) Cabinet: A mimicked chest turned into a cabinet, now taxidermied and displayed as a cautionary trophy of a mimic encounter.
 
-* Griffin Head Trophy: The preserved head of a griffin, showcasing the prowess of a legendary monster hunter.
+* [Griffon](https://www.dndbeyond.com/monsters/16913-griffon) Head Trophy: The preserved head of a griffin, showcasing the prowess of a legendary monster hunter.
 
 * Beholder Eye Collection: A bizarre display of preserved beholder eyes, each with a placard indicating the date and location of acquisition.
 
-* Owlbear Rug: The taxidermied hide of an owlbear, stretched out and displayed as a rug in a hunter's lodge or adventurer's guild.
+* [Owlbear](https://www.dndbeyond.com/monsters/16975-owlbear) Rug: The taxidermied hide of an owlbear, stretched out and displayed as a rug in a hunter's lodge or adventurer's guild.
 
 * Dragonling Trophy: A small taxidermied version of a dragon, mounted on a wooden plaque as a display of a brave adventurer's triumph over a wyrmling.
 
