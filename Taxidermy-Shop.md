@@ -17,7 +17,7 @@ List of Taxidermied Monsters
 
 * Beholder Eye Collection: A bizarre display of preserved beholder eyes, each with a placard indicating the date and location of acquisition.
 
-* [Owlbear](https://www.dndbeyond.com/monsters/16975-owlbear) Rug: The taxidermied hide of an owlbear, stretched out and displayed as a rug in a hunter's lodge or adventurer's guild.
+* [Owlbear Rug] (https://github.com/DrewOrtego/recipe-app-api/wiki/Owlbear-Rug): The taxidermied hide of an owlbear, stretched out and displayed as a rug in a hunter's lodge or adventurer's guild.
 
 * Dragonling Trophy: A small taxidermied version of a dragon, mounted on a wooden plaque as a display of a brave adventurer's triumph over a wyrmling.
 
