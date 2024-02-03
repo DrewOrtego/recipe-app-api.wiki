@@ -1,6 +1,6 @@
 HP 5 (each)
 
-Speed 10ft
+Speed 10
 
 Behavior
 --------
