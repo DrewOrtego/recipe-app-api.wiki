@@ -11,7 +11,7 @@ There is a second room which players will have to earn the right to enter, after
 
 List of Taxidermied Monsters
 ----------------------------
-* [Mimic](https://www.dndbeyond.com/monsters/16957-mimic) Cabinet: A mimicked chest turned into a cabinet, now taxidermied and displayed as a cautionary trophy of a mimic encounter.
+* [Mimic](https://github.com/DrewOrtego/recipe-app-api/wiki/Mimic) Cabinet: A mimicked chest turned into a cabinet, now taxidermied and displayed as a cautionary trophy of a mimic encounter.
 
 * [Griffon](https://www.dndbeyond.com/monsters/16913-griffon) Head Trophy: The preserved head of a griffin, showcasing the prowess of a legendary monster hunter.
 
