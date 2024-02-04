@@ -1,0 +1,5 @@
+The story begins in a tavern. All the characters are huddled around a table, and a man is speaking to them about...?
+
+What the characters might not realize is that they're in a time loop! At the end of every session, the time loop resets them back to the tavern, in the middle of the conversation. This also resets everything they've done in the world. Think of the state of the game at the beginning of a session as a "save point", giving the players a chance to experience the same scenarios in different ways, or even "speed run" through them once they've learned the right tricks. Ultimately, the time loop can be stopped, but how?
+
+Players who haven't played yet will not know what's going on, so the NPC they're speaking to has to prompt them with a question. They can respond to it as if they know what they're talking about, or with complete gibberish, but the NPC will need to react as if they've been talking for a while, and any unexpected shifts in the conversation should be met with surprise or confusion. Eventually, after the players have played a bit, they can build the context needed to carry on the conversation normally, even fast-track it if needed.
