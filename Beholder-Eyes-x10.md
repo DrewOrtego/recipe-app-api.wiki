@@ -1,6 +1,11 @@
+Stats 
+---
+
 HP 5 (each)
 
 SPD 10 (each)
+
+STR 5, DEX 5, CON 5, INT 5, WIS 5, CHA 5
 
 Undead
 
