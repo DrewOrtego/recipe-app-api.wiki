@@ -3,7 +3,9 @@ Should the players instigate it-- whether intentionally or not-- Goblin Court al
 Triggers
 ---
 
-Whenever the players talk about the goblins, they risk triggering the appearence of **Goblin Court**. Once triggered, a goblin will blow on a horn which the players can hear. Moments later, **Marsh** will be carried in on his chair, and Goblin Court will be in session.
+Whenever the players talk about the goblins, they risk triggering the appearence of **Goblin Court**.
+
+Once triggered, a goblin will blow on a horn which the players can hear. Moments later, **Marsh** will be carried in on his chair, and Goblin Court will be in session.
 
 Beginning Goblin Court
 ---
