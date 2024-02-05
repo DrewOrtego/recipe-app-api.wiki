@@ -16,10 +16,10 @@ Keeps weapons around to fight off any goblins who try to break in. Maybe a coupl
 
 Secretly a necromancer who can command an army of taxidermied monsters on-command.
 
-Quest
+Related Quests
 ---
 Wants a new cryptid for his collection. Players can bring the taxidermist the Jackaloupe from the Dark Forest.
 
-Reward
+Rewards
 ---
 ??????
