@@ -1,3 +1,6 @@
+Stats
+---
+
 AC 5, HP 15, SPD 5
 
 STR 20, DEX 12, CON 17, INT 3, WIS 12, CHA 7
