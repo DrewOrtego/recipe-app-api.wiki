@@ -9,6 +9,10 @@ Personality
 ---
 Sounds like Phil Hartman. 
 
+Quotes
+---
+* "Even goblins follow the writ of habeus corpus!"
+
 Related Quests
 ---
 * Can represent the characters in [Goblin Court](https://github.com/DrewOrtego/recipe-app-api/wiki/Goblin-Court) as the defending lawyer.
