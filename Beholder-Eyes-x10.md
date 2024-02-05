@@ -1,9 +1,6 @@
-Stats 
+Stats (each)
 ---
-
-HP 5 (each)
-
-SPD 10 (each)
+AC 5, HP 5, SPD 10
 
 STR 5, DEX 5, CON 5, INT 5, WIS 5, CHA 5
 
